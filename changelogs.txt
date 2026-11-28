@@ -1,0 +1,7 @@
+Updated to v1.3.65
+Support for latest Roblox version
+Runtime performance & stability improvements
+Optimized and improved pre-updating & offsets endpoint
+Improved client handling and caching
+Added additional checks and error handling
+Improved instance management and handling
